@@ -16,15 +16,15 @@ chương trình lọc tín hiệu và đo mức giảm nhiễu, mức thay đổ
 | Độ trễ | 50 ms | 150 ms |
 | RMSE sau lọc | 0,0996 | 0,0021 |
 
-## Chạy thử nhanh bằng copy – dán
+## Demo: chạy thử bằng copy – dán
 
-Thư mục `chay_nhanh` có hai tệp độc lập, không cần tải kho về. Mỗi tệp tự sinh tín hiệu, thiết kế
+Thư mục `demo` có hai tệp độc lập, không cần tải kho về. Mỗi tệp tự sinh tín hiệu, thiết kế
 hai bộ lọc, in bảng kết quả và vẽ tín hiệu trước, sau khi lọc.
 
 | Phần mềm | Tệp | Cách chạy |
 |---|---|---|
-| Python | [`chay_nhanh/chay_nhanh.py`](chay_nhanh/chay_nhanh.py) | Dán vào một tệp Python mới rồi chạy. Cần NumPy và Matplotlib: `pip install numpy matplotlib` |
-| Scilab | [`chay_nhanh/chay_nhanh.sce`](chay_nhanh/chay_nhanh.sce) | Dán vào SciNotes rồi bấm Execute (F5), hoặc dán thẳng vào cửa sổ lệnh |
+| Python | [`demo/so_sanh_fir.py`](demo/so_sanh_fir.py) | Dán vào một tệp Python mới rồi chạy. Cần NumPy và Matplotlib: `pip install numpy matplotlib` |
+| Scilab | [`demo/so_sanh_fir.sce`](demo/so_sanh_fir.sce) | Dán vào SciNotes rồi bấm Execute (F5), hoặc dán thẳng vào cửa sổ lệnh |
 
 Mở tệp trên GitHub rồi bấm nút **Copy raw file** ở góc phải phía trên phần mã để chép toàn bộ.
 Cả hai phần mềm đều phải in ra:
@@ -43,7 +43,7 @@ cả kho về, xem mục "Cách chạy".
 
 | Thư mục, tệp | Nội dung |
 |---|---|
-| `chay_nhanh/` | Hai tệp độc lập để copy – dán chạy thử |
+| `demo/` | Hai tệp độc lập để copy – dán chạy thử |
 | `python/` | Chương trình chính viết bằng Python |
 | `python/data/tin_hieu_vao.csv` | Dữ liệu vào: 2000 mẫu, ba cột `t_s`, `s_sach`, `x_vao` |
 | `python/ket_qua/` | Bảng CSV và hình PNG dùng trong báo cáo |

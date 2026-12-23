@@ -1,0 +1,2 @@
+N = 101: lech he so 2.8e-17, 12 Hz -1.26 dB, 30 Hz -22.07 dB, tre 50 ms
+N = 301: lech he so 2.8e-17, 12 Hz 0.03 dB, 30 Hz -67.61 dB, tre 150 ms

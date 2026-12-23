@@ -1,0 +1,23 @@
+KT1. Chức năng cơ bản (N = 101, fc = 20 Hz, fs = 1000 Hz)
+  [ĐẠT] Bộ lọc có đúng N hệ số: 101
+  [ĐẠT] Hệ số đối xứng h[n] = h[N-1-n]
+  [ĐẠT] Tổng hệ số bằng 1: 1.000000000000
+  [ĐẠT] Lọc giữ nguyên độ dài tín hiệu: 500 mẫu
+  [ĐẠT] Đáp ứng xung trùng với dãy h
+  [ĐẠT] Đáp ứng tần số tại 0 Hz bằng 1: 1.000000
+  [ĐẠT] Đo đúng biên độ 0,7 của một sin 12 Hz: 0.700000
+  [ĐẠT] Độ trễ bằng (N-1)/2 mẫu = 50 ms: 50.0 ms
+
+KT2. Theo mã TL02-G: 12 Hz + nhiễu 30 Hz, N = 101 và N = 301, cùng fc = 20 Hz
+  [ĐẠT] N = 101: số đo khớp lý thuyết, lệch < 0,1 dB: 0.0000 dB
+  [ĐẠT] N = 101: nhiễu 30 Hz giảm ít nhất 20 dB: -22.07 dB
+  [ĐẠT] N = 101: tín hiệu 12 Hz giữ trong ±1,5 dB: -1.26 dB
+  [ĐẠT] N = 101: trễ bằng (N-1)/2 mẫu: 50.0 ms
+  [ĐẠT] N = 301: số đo khớp lý thuyết, lệch < 0,1 dB: 0.0000 dB
+  [ĐẠT] N = 301: nhiễu 30 Hz giảm ít nhất 20 dB: -67.61 dB
+  [ĐẠT] N = 301: tín hiệu 12 Hz giữ trong ±1,5 dB: +0.03 dB
+  [ĐẠT] N = 301: trễ bằng (N-1)/2 mẫu: 150.0 ms
+  [ĐẠT] Bậc cao giảm nhiễu sâu hơn ít nhất 20 dB: -45.54 dB
+  [ĐẠT] Bậc cao trễ gấp 3 lần bậc thấp: 3.00 lần
+
+Tổng: 18/18 mục đạt.

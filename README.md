@@ -99,7 +99,8 @@ nào cũng ra đúng các tệp đang có trong kho và đúng nội dung trong 
 | Hình 3.1 | `ve_so_do.py` | `ket_qua/so_do_khoi.png` |
 | Hình 3.2 | `ve_so_do.py` | `ket_qua/luu_do_main.png` |
 | Hình 3.3 | `ve_so_do.py` | `ket_qua/luu_do_tre.png` |
-| Hình 4.1, Bảng 4.2, Bảng 4.3 | `kiem_thu.py` | `nhat_ky/kiem_thu.txt` |
+| Bảng 4.2 | `sinh_du_lieu.py` | `data/tin_hieu_vao.csv` (80 mẫu đầu) |
+| Hình 4.1, Bảng 4.3, Bảng 4.4 | `kiem_thu.py` | `nhat_ky/kiem_thu.txt` |
 | Hình 4.2 | `scilab/doi_chieu.sce` | `nhat_ky/scilab.txt` |
 | Hình 5.1 đến Hình 5.8 | `main.py` | `ket_qua/hinh1_…` đến `ket_qua/hinh8_…` (Hình 5.*k* là `hinh`*k*) |
 | Bảng 5.1 | `main.py` | `ket_qua/bang_so_sanh.csv` |
